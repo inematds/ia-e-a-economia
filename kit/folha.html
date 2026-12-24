@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Folha Dado ou Palpite</title>
+<style>
+body{max-width:720px;margin:2rem auto;padding:0 1rem;color:#222;background:#f7f7f9;font:1rem/1.55 system-ui,sans-serif}
+label{display:block;font-weight:700;margin:.8rem 0 .25rem}input,select,textarea{box-sizing:border-box;width:100%;font:inherit;padding:.4rem}
+button{font:inherit;padding:.4rem .8rem;margin-top:1rem}a{color:#854d0e}
+summary{cursor:pointer;font-weight:700}details{margin:.6rem 0} @media print{body{background:white;margin:0}button,.voltar{display:none}}
+</style>
+<main>
+<a class="voltar" href="index.html">Voltar ao painel</a>
+<h1>Folha Dado ou Palpite</h1>
+<p>Escolha uma frase sobre IA e economia. Preencha depois de abrir a fonte original. Imprima ou salve em PDF para guardar a sua leitura.</p>
+<label for="frase">O que foi dito?</label><textarea id="frase" rows="2"></textarea>
+<label for="fonte">Qual é a fonte original e de quando é?</label><textarea id="fonte" rows="2"></textarea>
+<label for="recorte">Qual foi o período, quem entrou na conta e o que foi medido?</label><textarea id="recorte" rows="2"></textarea>
+<label for="classe">Como você classifica a afirmação?</label>
+<select id="classe">
+<option value="">Escolha uma opção</option>
+<option>Dado observado ou resultado medido</option>
+<option>Estimativa com método publicado</option>
+<option>Hipótese sobre o futuro</option>
+<option>Conclusão além da evidência</option>
+<option>Sem informação suficiente</option>
+</select>
+<label for="revisada">Qual frase você consegue sustentar com essa fonte?</label><textarea id="revisada" rows="2"></textarea>
+<button type="button" onclick="window.print()">Imprimir ou salvar em PDF</button>
+<h2>Pratique com exemplos</h2>
+<details><summary>“Um em cada quatro trabalhadores vai perder o emprego.”</summary>
+<p>Conclusão além da evidência. A OIT e a NASK estimaram que um em cada quatro trabalha em ocupação com alguma exposição à IA generativa. O estudo classifica tarefas por exposição.</p></details>
+<details><summary>“Em 2024, 41,9% das empresas industriais do recorte do IBGE usaram IA.”</summary>
+<p>Indicador observado em pesquisa. O recorte inclui indústrias de extração e transformação com 100 ou mais pessoas ocupadas no Brasil.</p></details>
+<details><summary>“Se a IA reduzir o tempo de atendimento, os salários devem subir.”</summary>
+<p>Hipótese. Para conferir, procure dados de salários, horas e produtividade no mesmo grupo e período, com uma forma de distinguir o efeito da IA de outras mudanças.</p></details>
+</main>
+</html>

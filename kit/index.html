@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dado ou Palpite · Indicadores de IA e economia</title>
+<style>
+:root{color-scheme:dark;--bg:#0c0c10;--card:#16161e;--text:#e9e9ee;--mut:#b2b2c1;--line:#383842;--accent:#facc15;--dark:#1a1206}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:1rem/1.6 system-ui,sans-serif}
+main{width:min(1120px,calc(100% - 2rem));margin:auto;padding:3rem 0}
+h1{font-size:clamp(2.2rem,6vw,4rem);line-height:1.04;margin:.3em 0}
+header p{max-width:62ch;color:var(--mut)}
+.inema,.tipo{font-size:.85rem;letter-spacing:.06em;font-weight:700}
+.inema,a,.valor{color:var(--accent)}
+nav{display:flex;flex-wrap:wrap;gap:.55rem;margin:1.5rem 0}
+button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.55rem .9rem;cursor:pointer}
+button[aria-pressed="true"]{background:var(--accent);color:var(--dark);border-color:var(--accent);font-weight:700}
+[hidden]{display:none!important}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:1rem}
+.card{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:1.2rem;overflow-wrap:anywhere}
+.card[hidden]{display:none}.valor{font-size:2.3rem;font-weight:800;line-height:1;margin:.75rem 0}
+h2{font-size:1.16rem;line-height:1.3;margin:0}.periodo,dd{color:var(--mut)}dt{font-weight:700}dd{margin:0 0 .8rem}
+footer{margin-top:2rem} :focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+@media print{
+  :root{color-scheme:light;--bg:white;--card:white;--text:#16161e;--mut:#333;--line:#777;--accent:#854d0e}
+  main{padding:0;width:100%}nav{display:none}.grid{display:block}.card{break-inside:avoid;margin-bottom:1rem}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <p class="inema">INEMA.CLUB</p>
+  <h1>Dado ou Palpite</h1>
+  <p>Confira o que cada número diz sobre IA, trabalho e renda. Abra a fonte para ver o período, quem entrou na conta e como o resultado foi obtido.</p>
+</header>
+<nav aria-label="Filtrar indicadores" hidden id="filtros">
+  <button type="button" data-filtro="" aria-pressed="true">Todos</button>
+  <button type="button" data-filtro="Exposição" aria-pressed="false">Exposição</button>
+  <button type="button" data-filtro="Adoção" aria-pressed="false">Adoção</button>
+  <button type="button" data-filtro="Produtividade" aria-pressed="false">Produtividade</button>
+  <button type="button" data-filtro="Renda" aria-pressed="false">Renda</button>
+</nav>
+<p id="resultado" role="status"></p>
+<div class="grid">
+<article class="card" data-tema="Exposição" id="oit-exposicao"><div class="tipo">Exposição · Estimativa por tarefas</div><p class="valor">1 em 4</p><h2>Trabalhadores em ocupações com alguma exposição à IA generativa</h2><p class="periodo">Estimativa publicada em maio de 2025</p><dl><dt>O que mede</dt><dd>Emprego mundial. A OIT e a NASK combinaram avaliações de tarefas com dados de emprego.</dd><dt>Limite da evidência</dt><dd>A estimativa não conta demissões. Também não mede quantas empresas já usam IA.</dd></dl><a href="https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure" rel="noreferrer">OIT e NASK · Índice mundial de exposição</a></article>
+<article class="card" data-tema="Exposição" id="oit-exposicao-maxima"><div class="tipo">Exposição · Estimativa por tarefas</div><p class="valor">3,3%</p><h2>Emprego na faixa de maior exposição à IA generativa</h2><p class="periodo">Estimativa publicada em maio de 2025</p><dl><dt>O que mede</dt><dd>Emprego mundial. Faixa mais alta do mesmo índice da OIT e da NASK, incluída no número de 1 em 4.</dd><dt>Limite da evidência</dt><dd>O percentual não prevê substituição integral nem informa quando as tarefas podem mudar.</dd></dl><a href="https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure" rel="noreferrer">OIT e NASK · Índice mundial de exposição</a></article>
+<article class="card" data-tema="Adoção" id="ocde-adocao"><div class="tipo">Adoção · Indicador de uso</div><p class="valor">20%</p><h2>Empresas que usaram IA no recorte da OCDE</h2><p class="periodo">2025 · relatório de novembro de 2026</p><dl><dt>O que mede</dt><dd>Média das economias da OCDE cobertas pelo relatório. Empresas com 10 ou mais pessoas ocupadas no recorte.</dd><dt>Limite da evidência</dt><dd>Saber que uma empresa usa IA não revela a frequência de uso, o ganho de produtividade ou o impacto nas vagas.</dd></dl><a href="https://www.oecd.org/en/publications/oecd-digital-economy-and-society-outlook-2026_022ed474-en/full-report/digital-technology-diffusion-and-the-economy_b355e780.html" rel="noreferrer">OCDE · Digital Economy and Society Outlook 2026, figura 3.1</a></article>
+<article class="card" data-tema="Adoção" id="ibge-adocao"><div class="tipo">Adoção · Indicador de uso</div><p class="valor">41,9%</p><h2>Empresas industriais do recorte brasileiro que usaram IA</h2><p class="periodo">2024 · divulgado em setembro de 2025</p><dl><dt>O que mede</dt><dd>Indústrias extrativas e de transformação no Brasil com 100 ou mais pessoas ocupadas. Em 2022, o percentual publicado era 16,9%.</dd><dt>Limite da evidência</dt><dd>O dado não representa todas as empresas brasileiras. Setores, porte e período diferem do recorte da OCDE.</dd></dl><a href="https://www.ibge.gov.br/estatisticas/investigacoes-experimentais/estatisticas-experimentais/35867-pesquisa-de-inovacao-semestral.html" rel="noreferrer">IBGE · Pintec Semestral, Indicadores Temáticos 2024</a></article>
+<article class="card" data-tema="Produtividade" id="qje-prod"><div class="tipo">Produtividade · Resultado de estudo</div><p class="valor">+15%</p><h2>Problemas resolvidos por hora com assistência de IA</h2><p class="periodo">Artigo publicado em fevereiro de 2025</p><dl><dt>O que mede</dt><dd>Estudo de uma empresa, com 5.172 atendentes na amostra total. A pesquisa observou 1.636 atendentes depois que passaram a ter acesso à IA na implantação escalonada.</dd><dt>Limite da evidência</dt><dd>O resultado não mede o efeito sobre salários, emprego total ou produtividade de outros setores.</dd></dl><a href="https://academic.oup.com/qje/article/140/2/889/7990658" rel="noreferrer">Brynjolfsson, Li e Raymond · The Quarterly Journal of Economics</a></article>
+<article class="card" data-tema="Renda" id="oit-renda"><div class="tipo">Renda · Estimativa agregada</div><p class="valor">52,6%</p><h2>Parcela mundial da renda que veio do trabalho</h2><p class="periodo">2025 · estimativa divulgada em janeiro de 2026</p><dl><dt>O que mede</dt><dd>Fatia da renda total mundial atribuída ao trabalho, incluindo o componente do trabalho na renda de quem trabalha por conta própria.</dd><dt>Limite da evidência</dt><dd>A parcela não identifica o efeito da IA sobre salários nem quem ficou com o ganho de um projeto específico.</dd></dl><a href="https://www.ilo.org/sites/default/files/2026-01/9789220430569_WOW-Trends_2026.pdf#page=38" rel="noreferrer">OIT · Employment and Social Trends 2026</a></article>
+</div>
+<footer><a href="folha.html">Preencher ou imprimir a folha Dado ou Palpite</a></footer>
+</main>
+<script>
+const nav = document.querySelector('#filtros');
+const cards = [...document.querySelectorAll('.card')];
+const resultado = document.querySelector('#resultado');
+nav.hidden = false;
+function filtrar(tema) {
+  for (const botao of nav.querySelectorAll('button')) {
+    botao.setAttribute('aria-pressed', String(botao.dataset.filtro === tema));
+  }
+  let visiveis = 0;
+  for (const card of cards) {
+    card.hidden = tema !== '' && card.dataset.tema !== tema;
+    if (!card.hidden) visiveis += 1;
+  }
+  resultado.textContent = visiveis + (visiveis === 1 ? ' indicador' : ' indicadores');
+}
+nav.addEventListener('click', (evento) => {
+  const botao = evento.target.closest('button[data-filtro]');
+  if (botao) filtrar(botao.dataset.filtro);
+});
+filtrar('');
+</script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "oit-exposicao", "tema": "Exposição", "valor": "1 em 4",
+    "titulo": "Trabalhadores em ocupações com alguma exposição à IA generativa",
+    "periodo": "Estimativa publicada em maio de 2025", "tipo": "Estimativa por tarefas",
+    "recorte": "Emprego mundial. A OIT e a NASK combinaram avaliações de tarefas com dados de emprego.",
+    "limite": "A estimativa não conta demissões. Também não mede quantas empresas já usam IA.",
+    "fonte": "OIT e NASK · Índice mundial de exposição",
+    "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
+  },
+  {
+    "id": "oit-exposicao-maxima", "tema": "Exposição", "valor": "3,3%",
+    "titulo": "Emprego na faixa de maior exposição à IA generativa",
+    "periodo": "Estimativa publicada em maio de 2025", "tipo": "Estimativa por tarefas",
+    "recorte": "Emprego mundial. Faixa mais alta do mesmo índice da OIT e da NASK, incluída no número de 1 em 4.",
+    "limite": "O percentual não prevê substituição integral nem informa quando as tarefas podem mudar.",
+    "fonte": "OIT e NASK · Índice mundial de exposição",
+    "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
+  },
+  {
+    "id": "ocde-adocao", "tema": "Adoção", "valor": "20%",
+    "titulo": "Empresas que usaram IA no recorte da OCDE",
+    "periodo": "2025 · relatório de novembro de 2026", "tipo": "Indicador de uso",
+    "recorte": "Média das economias da OCDE cobertas pelo relatório. Empresas com 10 ou mais pessoas ocupadas no recorte.",
+    "limite": "Saber que uma empresa usa IA não revela a frequência de uso, o ganho de produtividade ou o impacto nas vagas.",
+    "fonte": "OCDE · Digital Economy and Society Outlook 2026, figura 3.1",
+    "url": "https://www.oecd.org/en/publications/oecd-digital-economy-and-society-outlook-2026_022ed474-en/full-report/digital-technology-diffusion-and-the-economy_b355e780.html"
+  },
+  {
+    "id": "ibge-adocao", "tema": "Adoção", "valor": "41,9%",
+    "titulo": "Empresas industriais do recorte brasileiro que usaram IA",
+    "periodo": "2024 · divulgado em setembro de 2025", "tipo": "Indicador de uso",
+    "recorte": "Indústrias extrativas e de transformação no Brasil com 100 ou mais pessoas ocupadas. Em 2022, o percentual publicado era 16,9%.",
+    "limite": "O dado não representa todas as empresas brasileiras. Setores, porte e período diferem do recorte da OCDE.",
+    "fonte": "IBGE · Pintec Semestral, Indicadores Temáticos 2024",
+    "url": "https://www.ibge.gov.br/estatisticas/investigacoes-experimentais/estatisticas-experimentais/35867-pesquisa-de-inovacao-semestral.html"
+  },
+  {
+    "id": "qje-prod", "tema": "Produtividade", "valor": "+15%",
+    "titulo": "Problemas resolvidos por hora com assistência de IA",
+    "periodo": "Artigo publicado em fevereiro de 2025", "tipo": "Resultado de estudo",
+    "recorte": "Estudo de uma empresa, com 5.172 atendentes na amostra total. A pesquisa observou 1.636 atendentes depois que passaram a ter acesso à IA na implantação escalonada.",
+    "limite": "O resultado não mede o efeito sobre salários, emprego total ou produtividade de outros setores.",
+    "fonte": "Brynjolfsson, Li e Raymond · The Quarterly Journal of Economics",
+    "url": "https://academic.oup.com/qje/article/140/2/889/7990658"
+  },
+  {
+    "id": "oit-renda", "tema": "Renda", "valor": "52,6%",
+    "titulo": "Parcela mundial da renda que veio do trabalho",
+    "periodo": "2025 · estimativa divulgada em janeiro de 2026", "tipo": "Estimativa agregada",
+    "recorte": "Fatia da renda total mundial atribuída ao trabalho, incluindo o componente do trabalho na renda de quem trabalha por conta própria.",
+    "limite": "A parcela não identifica o efeito da IA sobre salários nem quem ficou com o ganho de um projeto específico.",
+    "fonte": "OIT · Employment and Social Trends 2026",
+    "url": "https://www.ilo.org/sites/default/files/2026-01/9789220430569_WOW-Trends_2026.pdf#page=38"
+  }
+]

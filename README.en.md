@@ -1,0 +1,57 @@
+# Fact or Guess · AI and the Economy
+
+[![Fact or Guess](guia/assets/banner-en.jpg)](https://inematds.github.io/ia-e-a-economia/guia/en/)
+
+[Português](README.md) · [English](README.en.md) · [Español](README.es.md)
+
+## What it is
+
+You read that AI is going to change jobs, but you want to know where that claim comes from. Fact or Guess is a free kit with indicators on employment, AI use, productivity, and income. For each figure, you can see the source, the time period, who was counted, and what the evidence can support. The worksheet helps you check a claim in a few steps. Just open it in your browser.
+
+[Open the guide](https://inematds.github.io/ia-e-a-economia/guia/en/) · [Use the dashboard](https://inematds.github.io/ia-e-a-economia/kit/) · [Fill out the worksheet](https://inematds.github.io/ia-e-a-economia/kit/folha.html) · [Build it from scratch](PLAYBOOK.en.md)
+
+## Ask your AI
+
+Copy the [prompt](PEDIDO.en.md) if you’d like help checking a claim. You can also fill out the worksheet on your own.
+
+## What’s in the kit
+
+Use this kit to see what the numbers on AI and the economy can support.
+
+- **Local dashboard.** Filter six indicators by topic and open the original sources as needed.
+- **Fact or Guess worksheet.** Record a claim, classify the evidence, and print the completed worksheet.
+- **Editable data.** Use the JSON file to correct, update, or adapt the indicators.
+- **Playbook.** Rebuild the dashboard for a different topic.
+- **Tests.** Check that the files are consistent, the sources are documented, and the dashboard builds correctly.
+
+## Technical setup
+
+Open `kit/index.html` and `kit/folha.html` in your browser. Both pages work offline. To rebuild the dashboard, use Python 3.10 or later. It only requires the standard library.
+
+```bash
+git clone https://github.com/inematds/ia-e-a-economia
+cd ia-e-a-economia
+python3 kit/gerar.py
+python3 -m unittest discover -s testes
+```
+
+The data is in `kit/dados.json`. The generator validates the fields and inserts the cards into the HTML in `kit/modelo.html`. Links open only when you click them. Your worksheet entries stay in memory until you leave the page. Print the worksheet or save it as a PDF to keep a copy.
+
+## The process from start to finish
+
+| Step | Action | Who does it |
+|---|---|---|
+| 1 | Open the links in `kit/dados.json` and check the figure, time period, and population covered | You |
+| 2 | Edit the JSON with the updated figure and explain what the source covers | You |
+| 3 | Run `python3 kit/gerar.py` | Script |
+| 4 | Run `python3 -m unittest discover -s testes` | Script |
+| 5 | Open `kit/index.html` and `kit/folha.html`, try the filters, and fill out a sample worksheet | You |
+| 6 | Use `git commit` and `git push` to publish to your GitHub Pages site if you wish | You |
+
+**Three ways to explore the project.** Follow the learning path in the guide, build the dashboard with the [Playbook](PLAYBOOK.en.md), or use the working kit in [kit/](kit/).
+
+## Sources and how to read the data
+
+The ILO’s exposure estimates describe which tasks generative AI could affect. In the OECD and IBGE data, AI use refers to the businesses covered by each survey. The customer support study measures productivity in a specific rollout. The labor income share is an aggregate measure. Each indicator links to its original source and provides context.
+
+Open and free content from [INEMA.CLUB](https://inema.club). Code licensed under the MIT License.

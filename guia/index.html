@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dado ou Palpite — confira os números sobre IA e trabalho</title>
+<meta name="description" content="Entenda o que os dados sobre IA, emprego, produtividade e renda sustentam. Abra as fontes e pratique com uma folha de checagem.">
+<meta property="og:title" content="Dado ou Palpite · IA e a economia">
+<meta property="og:description" content="Confira o que os números sobre IA e trabalho sustentam. Grátis no inema.club.">
+<meta property="og:image" content="https://inematds.github.io/ia-e-a-economia/guia/assets/banner.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/ia-e-a-economia/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/ia-e-a-economia/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/ia-e-a-economia/guia/es/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
+    --txt:#e9e9ee; --mut:#9a9aa6;
+    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
+    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
+    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    color-scheme:dark;
+  }
+  body.light{
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --txt:#1a1a22; --mut:#5b5b68;
+    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
+    --dica:#FEF9C3; --dica-b:#EAB308;
+    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
+    color-scheme:light;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+  body{margin:0;background:var(--bg);color:var(--txt);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
+  p{margin:0}
+  a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
+  svg{flex:none}
+  code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .col{max-width:760px}
+  .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* barra do topo */
+  .topo{border-bottom:1px solid var(--line)}
+  .topo .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
+  .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
+  .marca{display:inline-flex;align-items:center;gap:7px}
+  .marca .logo{color:var(--amb-t)}
+  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
+  .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
+  .lang{display:inline-flex;gap:2px}
+  .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
+  .lang a.on{color:var(--txt);background:var(--bg2)}
+
+  /* TOPO */
+  .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:start;padding-top:40px;padding-bottom:56px}
+  .h-top{grid-area:top}.h-bot{grid-area:bot;align-self:start}
+  .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
+  .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
+  .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
+  .manchete .l{display:block;text-wrap:balance}
+  .manchete em{font-style:normal;color:var(--amb-t)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
+  body.light a.btn{text-decoration:none}
+  .btn svg{width:18px;height:18px}
+  .btn.ghost{background:transparent;color:var(--txt);border-color:var(--line);font-weight:600}
+  .btn:hover{filter:brightness(1.07)} .btn.ghost:hover{border-color:var(--mut);filter:none}
+  .fatos{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:8px;font-size:.97rem}
+  .fatos li{display:flex;gap:10px;align-items:flex-start}
+  .fatos svg{width:18px;height:18px;margin-top:.22em}
+  .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35);align-self:start}
+  .hero .f2{grid-area:f2}.hero .f1{grid-area:f1}
+  .hero .f1 img,.hero .f2 img{display:block;width:100%;height:auto}
+  .hero .f1 img{aspect-ratio:16/9;object-fit:cover}
+
+  /* seções */
+  section{padding:68px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(1.6rem,3.5vw,2.3rem);font-weight:800;text-wrap:balance}
+  .sub{color:var(--mut);margin-top:12px;max-width:40em}
+  .kicker{font:800 clamp(1.35rem,2.6vw,1.75rem)/1.1 Sora,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px;padding-bottom:12px;border-bottom:3px solid var(--fill);display:inline-block}
+  .frase{font-size:clamp(1.1rem,1.6vw,1.25rem);line-height:1.6}
+  .tres-j{margin:16px 0;padding-left:1.2em;display:grid;gap:8px;font-size:1.05rem}
+  .tres-j b{color:var(--amb-t)}
+  .mut{color:var(--mut);font-size:.97rem}
+  .analogia{margin-top:22px;background:var(--dica);border:1px solid var(--line);border-left:4px solid var(--dica-b);border-radius:10px;padding:14px 18px;max-width:52em}
+  .analogia b{font-family:Sora,sans-serif;font-weight:600}
+  .largo{margin:28px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+  .largo img{display:block;width:100%;height:auto}
+  .largo.topo-sec{margin:0}
+  .risco{border:0;border-top:1px solid var(--line);margin:44px 0 40px}
+
+  /* o que é: as duas letras */
+  .gemeas{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px;max-width:640px}
+  .gemea{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center}
+  .gemea.f{border-color:var(--bad);background:var(--badbg)}
+  .gemea .letra{font:700 4.2rem/1.1 "JetBrains Mono",monospace}
+  .gemea .cod{font:700 1rem "JetBrains Mono",monospace;margin-top:6px}
+  .gemea .rot{font:600 .78rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-top:6px}
+  .gemea.f .rot{color:var(--bad)}
+  .exemplo{display:inline-block;font:700 .72rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;background:var(--fill);color:var(--tinta);border-radius:999px;padding:.25em .7em;margin-left:.4em;vertical-align:middle}
+
+  /* públicos */
+  .publicos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+  .pub{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .quem-img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}
+  .pub h3{font-size:1.15rem;font-weight:800;margin:16px 18px 8px}
+  .pub p{margin:0 18px;color:var(--mut);font-size:.97rem}
+  .pub .usa{margin:auto 18px 18px;padding-top:12px;color:var(--txt);font-size:.9rem}
+  .pub .usa b{color:var(--amb-t)}
+
+  /* passos */
+  .passos{margin-top:34px;display:grid;gap:16px;max-width:860px}
+  .passo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .passo header{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+  .n{flex:none;width:46px;height:46px;border-radius:12px;background:var(--fill);color:var(--tinta);font:800 1.4rem/46px Sora,sans-serif;text-align:center}
+  .passo h3{font-size:clamp(1.2rem,2.2vw,1.45rem);font-weight:800}
+  .quem{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:start;padding:11px 0;border-top:1px solid var(--line)}
+  .tag{display:inline-block;justify-self:start;margin-top:.15em;font:600 .75rem/1 Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:.5em .65em;border-radius:6px;border:1px solid var(--dash);color:var(--txt);white-space:nowrap}
+  .tag.prog{background:var(--fill);border-color:var(--fill);color:var(--tinta)}
+  .tag.ia{background:var(--txt);border-color:var(--txt);color:var(--bg)}
+  .porque{border-top:1px solid var(--line);padding-top:12px;color:var(--mut);font-size:.97rem}
+  .porque span{font:600 .75rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--txt);margin-right:.6em}
+
+  /* as 3 respostas: faixa com animação à esquerda */
+  .jeitos-l{display:grid;gap:40px;margin-top:32px}
+  .jeito-l{display:grid;grid-template-columns:400px minmax(0,1fr);gap:32px;align-items:start;padding-bottom:40px;border-bottom:1px solid var(--line)}
+  .jl-txt{display:flex;flex-direction:column;gap:12px}
+  .jl-txt .num{font:600 .8rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+  .jl-txt h3{font-size:1.5rem;font-weight:800}
+  .jl-txt .bom{font-weight:600}
+  .jl-txt .analogia{margin-top:4px}
+  .chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+  .chips li{font:600 .78rem Inter,sans-serif;padding:.35em .6em;border-radius:6px;border:1px solid var(--dash)}
+  .scan{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:12px 14px 16px}
+  .scan .ctl{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;font:600 .78rem Sora,sans-serif;color:var(--mut)}
+  .scan .ctl button{background:transparent;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:.25em .7em;font:600 .78rem Sora,sans-serif;cursor:pointer}
+  .scan .lbl{font:600 .72rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:10px 0 6px}
+  .letras{display:flex;flex-wrap:wrap;gap:3px}
+  .lt{position:relative;display:flex;flex-direction:column;align-items:center;min-width:26px}
+  .lt .c{display:block;width:100%;text-align:center;font:700 1.35rem/1.6 "JetBrains Mono",monospace;border:1px solid var(--line);border-radius:6px;background:var(--card);transition:background .25s,border-color .25s,color .25s}
+  .lt .r{font:600 .62rem/1.2 Sora,sans-serif;color:var(--bad);margin-top:4px;min-height:1.6em;text-align:center;opacity:0;transition:opacity .25s;white-space:nowrap}
+  .lt.cur .c{border-color:var(--amb)}
+  .lt.ok .c{color:var(--txt)}
+  .lt.imp .c{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .lt.imp .r{opacity:1}
+  .lt.esp .c{border-color:var(--amb);border-style:dashed}
+  .lt.esp .r{opacity:1;color:var(--mut)}
+  .verdade{font:700 1.05rem "JetBrains Mono",monospace;min-height:1.6em;overflow-wrap:anywhere;opacity:0;transition:opacity .3s}
+  .veredito{margin-top:12px;border-radius:10px;padding:10px 12px;font:700 .95rem Sora,sans-serif;opacity:0;transition:opacity .3s;border:1px solid var(--line)}
+  .veredito.s{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .veredito.a{border-color:var(--amb);border-style:dashed}
+  .veredito.k{border-color:var(--ok);color:var(--ok)}
+  .scan.fim .verdade,.scan.fim .veredito{opacity:1}
+  .tabela-wrap{overflow-x:auto;margin-top:48px;border:1px solid var(--line);border-radius:14px}
+  .tabela{border-collapse:collapse;width:100%;min-width:620px;font-size:.95rem}
+  .tabela th,.tabela td{padding:12px 14px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+  .tabela thead th{border-top:none;font:800 .95rem Sora,sans-serif;background:var(--bg2)}
+  .tabela tbody th{font-weight:600;white-space:nowrap}
+
+  /* questões */
+  .questao{margin-top:36px;padding-top:28px;border-top:1px dashed var(--line)}
+  .questao:first-of-type{border-top:none;padding-top:0}
+  .q-tit{display:flex;align-items:center;gap:14px;font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:800}
+  .q-tit span{flex:none;width:42px;height:42px;border-radius:12px;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.2rem}
+  .duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+  .bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}
+  .bloco h3{font-size:1.15rem;font-weight:800;margin-bottom:8px}
+  .bloco p + p{margin-top:12px}
+  .medido{border-left:3px solid var(--fill);padding-left:12px;font-weight:500}
+  .msgs{display:grid;gap:10px;margin-top:6px}
+  .msg{background:#1f2c33;color:#e9edef;border-radius:14px 14px 14px 4px;padding:12px 14px;font-size:.97rem;max-width:30em}
+  .msg u{color:#53bdeb;text-decoration:underline}
+  .lista{list-style:none;margin:0;padding:0}
+  .lista li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+  .lista li:first-child{border-top:none}
+  .lista svg{width:18px;height:18px;margin-top:.28em;color:var(--mut)}
+  .lista.sim svg{color:var(--txt)}
+  .lista strong{font-weight:600;display:block}
+  .lista span{color:var(--mut);font-size:.97rem}
+
+  /* começar */
+  .tres{list-style:none;counter-reset:c;margin:28px 0 0;padding:0;display:grid;gap:12px}
+  .tres li{counter-increment:c;display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;align-items:start}
+  .tres li::before{content:counter(c);width:34px;height:34px;border-radius:10px;border:1px solid var(--dash);font:800 1rem/32px Sora,sans-serif;text-align:center}
+  .tres p{padding-top:.2em}
+  .pedido{margin-top:26px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+  .pedido-barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:12px 14px 12px 18px;border-bottom:1px solid var(--line)}
+  .pedido-barra p{font-size:.95rem;color:var(--mut)}
+  .pedido-barra .btn{min-height:44px;padding:.5em 1.05em}
+  .pedido pre{margin:0;padding:18px;font:400 .9rem/1.65 ui-monospace,"SF Mono",Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--txt)}
+  .cartoes3{display:grid;grid-template-columns:1fr;gap:12px;margin-top:22px}
+  .cartoes3 h3{font-size:1.05rem;margin-bottom:6px}
+
+  /* vídeos */
+  .video16{margin-top:26px;position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#000;max-width:860px}
+  .video16 iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .videos{display:grid;grid-template-columns:repeat(2,minmax(0,260px));gap:16px;margin-top:26px}
+  .short{margin:0}
+  .short a{position:relative;display:block;aspect-ratio:9/16;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--bg2)}
+  .short img{width:100%;height:100%;object-fit:cover;display:block}
+  .short .play{position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.4rem}
+  .short figcaption{margin-top:10px;font:600 .95rem Sora,sans-serif}
+
+  /* medido */
+  .numeros{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+  .numero{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+  .numero b{font:800 2.1rem/1 Sora,sans-serif;color:var(--amb-t)}
+  .numero span{color:var(--mut);font-size:.93rem}
+
+  /* perguntas */
+  .faq{margin-top:26px;border-top:1px solid var(--line)}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:17px 2px;font:600 1.05rem/1.35 Sora,sans-serif}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";flex:none;font:400 1.5rem/1 Inter,sans-serif;color:var(--mut)}
+  .faq details[open] summary::after{content:"\2212"}
+  .faq details p{padding:0 2px 18px;color:var(--mut);max-width:42em}
+
+  .fecho{text-align:center}
+  .fecho h2{max-width:20em;margin:0 auto}
+  .fecho p{margin:16px auto 0;max-width:30em;font-size:1.1rem}
+  .fecho .cta{justify-content:center;margin-top:22px}
+  .tresv{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;margin-top:20px;font-size:.95rem}
+
+  footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--mut);font-size:.9rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
+  footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+  footer a{color:var(--mut)}
+  footer a.inema{color:var(--sky)}
+  .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
+
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;grid-template-areas:"top" "bot" "f2" "f1";gap:28px;padding-top:34px;padding-bottom:48px}
+    .publicos{grid-template-columns:1fr}
+    .jeito-l{grid-template-columns:1fr}
+    .duas{grid-template-columns:1fr}
+    .numeros{grid-template-columns:1fr 1fr}
+    .menu{display:none}
+    section{padding:52px 0}
+  }
+  @media (max-width:480px){
+    .wrap{padding:0 16px}
+    .manchete{font-size:clamp(1.6rem,6.4vw,2.2rem)}
+    .cta .btn{flex:1 1 auto}
+    .passo,.bloco{padding:18px}
+    .quem{grid-template-columns:1fr;gap:7px}
+    .n{width:40px;height:40px;line-height:40px;font-size:1.2rem}
+    .videos{grid-template-columns:1fr 1fr;gap:12px}
+    .numeros{grid-template-columns:1fr}
+    .pedido-barra .btn{width:100%}
+    .gemea .letra{font-size:3.2rem}
+    .lt{min-width:22px}
+    .lt .c{font-size:1.1rem}
+  }
+  @media (max-width:640px){
+    .tabela-wrap{position:relative;background:linear-gradient(to left,rgba(250,204,21,.18),transparent 28px) right/28px 100% no-repeat}
+    .tabela-wrap::before{content:"\2194";position:sticky;left:0;display:block;text-align:right;padding:6px 10px 0;color:var(--amb-t);font:700 1rem Sora,sans-serif}
+  }
+
+  /* cenas (novo-guia.py): base comum; o desenho de cada cena vem do <style> do corpo */
+  .scan [data-at]{opacity:.16;transition:opacity .3s,transform .3s,background .3s,border-color .3s}
+  .scan [data-at].on{opacity:1}
+  .scan .ctl>span{min-width:0}.scan .ctl button{flex:none;min-height:32px}
+  .q-img{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+  .q-img img{display:block;width:100%;height:100%;object-fit:cover}
+  /* mapa "O que gasta IA" (#custos, D40): no celular cada etapa vira um bloco, para a variável aparecer sem arrastar */
+  #custos .tres-c{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:26px 0}
+  #custos code{overflow-wrap:anywhere}#custos table{width:100%;border-collapse:collapse}
+  @media(max-width:820px){#custos .tres-c{grid-template-columns:1fr}}
+  @media(max-width:540px){#custos table{min-width:0;display:block}#custos tbody,#custos thead{display:block}#custos tr:first-child{display:none}
+    #custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos td{display:block;padding:1px 0;border:0}#custos td:first-child{font-family:Sora;font-weight:800}}
+  .cta .btn{text-align:center}.tresv span{color:var(--mut)}.fonte{font-size:.93rem}
+
+.rastro,.adocao,.prod{margin:.6rem .75rem;padding:.7rem;border:1px solid var(--line);border-radius:12px}.rastro strong,.adocao b,.grande{color:var(--amb);font-size:1.7rem}.rastro p{margin:.2rem 0}.adocao{display:flex;align-items:center;justify-content:space-between}.prod{border-left:5px solid var(--amb)}.scan>p,.grande{padding:0 .75rem}
+</style>
+</head>
+<body>
+<div class="topo"><div class="wrap">
+  <span class="marca">
+    <a class="logo" href="#top">📊 Dado ou Palpite</a>
+    <span class="sep" aria-hidden="true">|</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <span class="sep" aria-hidden="true">-</span>
+    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+  </span>
+  <nav class="menu" aria-label="Seções"><a href="#jeitos">Como ler os dados</a><a href="#importantes">Questões</a><a href="#comecar">Na prática</a><a href="#prova">Medido</a></nav>
+  <span class="lang" aria-label="Idioma"><a class="on" aria-current="true" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
+</div></div>
+
+<header class="hero" id="top"><div class="wrap">
+<div class="h-top">
+<h1>
+<span class="marcao"><span class="nm">Dado ou Palpite</span> <span class="esp">IA e a economia</span></span><span class="vh">: </span>
+<span class="manchete"><span class="l">A IA muda tarefas.</span> <span class="l">Os dados mostram onde.</span> <span class="l">Você confere a fonte.</span></span>
+</h1>
+<p class="lead">Você lê que a IA vai acabar com vagas ou aumentar salários e quer saber de onde saiu a afirmação. Dado ou Palpite reúne dados públicos com período e recorte para você conferir uma manchete e escrever uma conclusão que a fonte sustenta.</p>
+</div>
+<figure class="f2"><img alt="Dado ou Palpite. Confira os números sobre IA e trabalho." height="788" src="assets/banner.jpg" width="1400"/></figure>
+<div class="h-bot">
+<div class="cta">
+<a class="btn" href="../kit/index.html">Abrir o painel</a>
+<a class="btn ghost" href="../kit/folha.html">Preencher a folha</a>
+</div>
+<ul class="fatos">
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Painel e folha gratuitos no navegador.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Fontes originais com data e recorte.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Quatro temas, da exposição à renda.</span></li>
+</ul>
+</div>
+<figure class="f1"><img alt="Uma lupa destaca uma linha em um relatório." height="733" src="assets/hero.jpg" width="1100"/></figure>
+</div></header>
+
+<main>
+
+
+
+
+<section id="resumo"><div class="wrap"><div class="col">
+<p class="kicker">Para que serve este kit</p>
+<p class="frase"><strong>Você quer saber de onde vieram os números que circulam sobre IA e trabalho.</strong> Este kit gratuito traz três coisas:</p>
+<ul class="tres-j">
+<li>Um painel com indicadores públicos e ligação para cada fonte.</li>
+<li>Uma folha para classificar uma frase e registrar o que a evidência permite dizer.</li>
+<li>Um roteiro para atualizar os indicadores quando a fonte publicar um novo resultado.</li>
+</ul>
+<p class="mut">As páginas funcionam no navegador. Você pode guardar o kit e usar offline.</p>
+<h2 style="margin-top:44px">O que é exposição de uma ocupação?</h2>
+<p class="sub">Uma ocupação reúne tarefas. Um estudo de exposição avalia quais dessas tarefas a IA generativa pode afetar. Uma empresa ainda precisa decidir se adota a tecnologia, em quais etapas e com que revisão.</p>
+
+<p class="analogia"><b>Como no dia a dia:</b> Em uma loja, responder dúvidas sobre horário e organizar uma devolução difícil são tarefas da mesma função. A tecnologia pode mudar apenas uma delas.</p>
+</div></div></section>
+
+<section id="quem"><div class="wrap">
+<p class="kicker">Para quem</p>
+<h2>É para você se…</h2>
+<div class="publicos">
+<article class="pub"><img alt="Relatório ao lado de um celular." class="quem-img" height="507" loading="lazy" src="assets/quem-leigo.jpg" width="760"/>
+<h3>Você leu uma manchete alarmante</h3>
+<p>Você quer descobrir a que grupo o número se refere e o que a pesquisa mediu.</p>
+<p class="usa">Use o painel para localizar o recorte.</p></article>
+<article class="pub"><img alt="Cadernos e calculadora em uma mesa." class="quem-img" height="507" loading="lazy" src="assets/quem-familia.jpg" width="760"/>
+<h3>Você vai discutir IA com a equipe</h3>
+<p>Alguém citou um ganho de produtividade. Você quer saber qual trabalho foi observado e se o caso se parece com o seu.</p>
+<p class="usa">Preencha uma folha e leve a fonte para a conversa.</p></article>
+<article class="pub"><img alt="Tablet e lápis em uma mesa de estudo." class="quem-img" height="507" loading="lazy" src="assets/quem-dev.jpg" width="760"/>
+<h3>Você quer acompanhar o que muda</h3>
+<p>Você precisa distinguir a adoção nas empresas da mudança nas tarefas e na renda do trabalho.</p>
+<p class="usa">Percorra os quatro filtros e compare períodos dentro da mesma série.</p></article>
+</div>
+</div></section>
+
+<section id="passos"><div class="wrap">
+<figure class="largo topo-sec"><img alt="Arte com exposição, adoção, produtividade e renda." height="788" loading="lazy" src="assets/banner-grade.jpg" width="1400"/></figure>
+<hr class="risco"/>
+<p class="kicker">Como funciona</p>
+<h2>Confira uma frase em três passos</h2>
+<p class="sub">Comece por algo que você ouviu e que afetaria uma decisão sua.</p>
+<div class="passos">
+<article class="passo">
+<header><span class="n">1</span><h3>Anote a afirmação</h3></header>
+<div class="quem"><span class="tag">Você</span><p>Copie a frase inteira. Circule o verbo que ela usa, como expor, adotar, demitir ou ganhar.</p></div>
+<p class="porque"><span>Por quê</span> Esses verbos descrevem perguntas diferentes.</p>
+</article>
+<article class="passo">
+<header><span class="n">2</span><h3>Abra a fonte pelo painel</h3></header>
+<div class="quem"><span class="tag prog">O programa</span><p>Cada cartão mostra período, recorte, tipo de evidência e um link para o relatório ou estudo.</p></div>
+<p class="porque"><span>Por quê</span> O denominador diz quem entrou na conta.</p>
+</article>
+<article class="passo">
+<header><span class="n">3</span><h3>Reescreva com a evidência</h3></header>
+<div class="quem"><span class="tag prog">O programa</span><p>Use a folha para registrar o dado ou a estimativa que encontrou.</p></div>
+<div class="quem"><span class="tag">Você</span><p>Se a frase promete um efeito futuro, diga qual evidência ainda falta.</p></div>
+<p class="porque"><span>Por quê</span> A frase revisada pode ser conferida por outra pessoa.</p>
+</article>
+</div>
+</div></section>
+
+<section id="jeitos"><div class="wrap">
+<p class="kicker">Como ler os dados</p>
+<h2>Da tarefa ao uso e ao resultado</h2>
+<p class="sub">Os primeiros filtros ajudam a distinguir exposição, adoção e produtividade. A renda aparece em um cartão separado, ao lado dos demais indicadores.</p>
+<div class="jeitos-l">
+<article class="jeito-l">
+<div class="scan" data-cena="4"><div class="ctl"><span>Ocupações expostas</span><button data-btn="" type="button">Pausar</button></div><div class="rastro" data-at="1"><strong>1 em 4</strong><p>Trabalhadores em ocupações com alguma exposição</p></div><div class="rastro" data-at="3"><strong>3,3%</strong><p>Emprego mundial na faixa mais alta</p></div></div>
+<div class="jl-txt">
+<p class="num">Potencial de mudança</p>
+<h3>Exposição</h3>
+<p class="bom">Leia quais tarefas podem mudar.</p>
+<p>No índice OIT–NASK de 2025, cerca de um em cada quatro trabalhadores está em ocupação com alguma exposição à IA generativa. A faixa de maior exposição representa 3,3% do emprego mundial e faz parte do primeiro número.</p>
+<p class="analogia">Pergunte se a manchete trocou a estimativa de exposição por uma contagem de demissões.</p>
+<ul class="chips"><li>Tarefas</li><li>Emprego mundial</li><li>Estimativa</li></ul>
+</div>
+</article>
+<article class="jeito-l">
+<div class="scan" data-cena="4"><div class="ctl"><span>Empresas que relatam uso</span><button data-btn="" type="button">Pausar</button></div><div class="adocao" data-at="1"><b>16,9%</b><span>2022</span></div><p data-at="2">Indústrias brasileiras do recorte da Pintec</p><div class="adocao" data-at="3"><b>41,9%</b><span>2024</span></div></div>
+<div class="jl-txt">
+<p class="num">Uso informado</p>
+<h3>Adoção</h3>
+<p class="bom">Veja qual grupo de empresas entrou na pesquisa.</p>
+<p>No Brasil, a Pintec acompanha indústrias extrativas e de transformação com pelo menos 100 pessoas ocupadas. O resultado de 2024 é 41,9%. Na OCDE, 20% se refere a outro universo de empresas e outro ano.</p>
+<p class="analogia">Compare a Pintec de 2022 com a Pintec de 2024. Confira a metodologia antes de colocar pesquisas diferentes no mesmo ranking.</p>
+<ul class="chips"><li>Porte da empresa</li><li>Série histórica</li></ul>
+</div>
+</article>
+<article class="jeito-l">
+<div class="scan" data-cena="4"><div class="ctl"><span>Atendimento assistido</span><button data-btn="" type="button">Pausar</button></div><p data-at="1">5.172 na amostra, 1.636 observados com acesso à IA</p><div class="prod" data-at="2">Problemas resolvidos por hora</div><strong class="grande" data-at="3">+15% em média</strong></div>
+<div class="jl-txt">
+<p class="num">Efeito em uma atividade</p>
+<h3>Produtividade</h3>
+<p class="bom">Descubra o que passou a render mais.</p>
+<p>Um estudo publicado no Quarterly Journal of Economics em 2025 estimou ganho médio de 15% em problemas resolvidos por hora com assistência de IA. O estudo acompanhou atendentes de uma empresa.</p>
+<p class="analogia">Para discutir renda, procure outra evidência: salários, remuneração de autônomos ou parcela da renda do trabalho no grupo e no período que importam para você.</p>
+<ul class="chips"><li>Problemas por hora</li><li>Estudo de uma empresa</li></ul>
+</div>
+</article>
+</div>
+<div class="tabela-wrap">
+<table class="tabela">
+<thead><tr><th></th><th>Exposição</th><th>Adoção</th><th>Produtividade</th></tr></thead>
+<tbody>
+<tr><th>Pergunta</th><td>Quais tarefas podem ser afetadas?</td><td>Quem já usa a tecnologia?</td><td>O que mudou no desempenho?</td></tr>
+<tr><th>Exemplo</th><td>Índice OIT–NASK</td><td>Pintec de 2024</td><td>Estudo com atendentes</td></tr>
+<tr><th>Confira</th><td>Categoria de exposição</td><td>Porte e setor pesquisados</td><td>Medida e contexto do resultado</td></tr>
+</tbody>
+</table>
+</div>
+</div></section>
+
+<section id="importantes"><div class="wrap">
+<p class="kicker">Questões importantes</p>
+<h2>Duas perguntas para levar à fonte</h2>
+<div class="questao"><img class="quem-img" style="max-width:380px" src="assets/questao-emprego.jpg" loading="lazy" alt="Cartões de tarefas com formatos distintos">
+<h3 class="q-tit"><span>1.</span> Exposição quer dizer que o emprego acabou?</h3>
+<p class="sub">O índice classifica o potencial de mudança nas tarefas. Para falar de vagas, abra uma série de emprego ou de contratações para a ocupação e o lugar que você quer entender.</p>
+<div class="duas">
+<div class="bloco">
+<h3>O que a OIT avaliou</h3>
+<p>As tarefas descritas nos perfis ocupacionais receberam avaliações de exposição à IA generativa. A classificação foi então ligada à presença das ocupações no emprego.</p>
+<p class="medido">Os grupos vão de exposição baixa ou mínima até a categoria mais alta.</p>
+</div>
+<div class="bloco">
+<h3>Como conferir uma manchete</h3>
+<p class="mut">Pegue o verbo da própria frase e veja se a fonte investigou a mesma coisa.</p>
+<div class="msgs">
+<p class="msg">“Uma ocupação tem tarefas expostas.”</p>
+<p class="msg">“Uma empresa eliminou vagas no trimestre.”</p>
+</div>
+</div>
+</div>
+<p class="analogia"><b>Como no dia a dia:</b> Se um aplicativo já consegue rascunhar um e-mail, ainda vale observar se alguém adotou o recurso, quem revisa e se a demanda por trabalho mudou.</p>
+</div>
+<div class="questao">
+<img class="quem-img" style="max-width:380px" src="assets/questao-renda.jpg" loading="lazy" alt="Fichas distribuídas em três recipientes">
+<h3 class="q-tit"><span>2.</span> Se a produtividade sobe, quem fica com o ganho?</h3>
+<p class="sub">O ganho pode aparecer em mais entregas, menos horas, preços menores, margens maiores ou renda do trabalho. Veja quais dessas mudanças a fonte acompanhou.</p>
+<div class="duas">
+<div class="bloco">
+<h3>Comece pelo que foi medido</h3>
+<ul class="lista sim">
+<li><div><strong>Trabalho por hora</strong><span>No estudo de atendimento, o resultado foi problemas resolvidos por hora.</span></div></li>
+<li><div><strong>Parcela da renda</strong><span>A OIT estimou que 52,6% da renda mundial em 2025 veio do trabalho.</span></div></li>
+<li><div><strong>Pergunta para uma equipe</strong><span>O tempo poupado mudou a jornada, o volume de entregas ou outro resultado?</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>Evidência para atribuir o efeito</h3>
+<ul class="lista">
+<li><div><strong>Antes e depois</strong><span>Compare períodos com carga de trabalho e regras de remuneração que façam sentido juntos.</span></div></li>
+<li><div><strong>Um grupo de comparação</strong><span>Pergunte o que aconteceu em uma operação parecida que ainda não introduziu a ferramenta.</span></div></li>
+</ul>
+</div>
+</div>
+<p class="analogia"><b>Como no dia a dia:</b> Se a fila no atendimento anda mais rápido, ainda é preciso observar se as pessoas saem no horário, assumem outros chamados ou passam a receber mais.</p>
+</div>
+</div></section>
+
+<!-- SEM-IA: painel e folha funcionam localmente; o pedido de ajuda à IA é opcional. -->
+
+<section id="precisa"><div class="wrap">
+<p class="kicker">Antes de instalar</p>
+<h2>O que você precisa para conferir uma frase</h2>
+<p class="sub"><strong>Comece no celular ou no computador.</strong> Use o <a href="../kit/index.html">painel no navegador</a>.</p>
+<div class="duas">
+<div class="bloco">
+<h3>Você precisa de</h3>
+<ul class="lista sim">
+<li><div><strong>Um navegador.</strong><span>O painel e a folha abrem como páginas comuns.</span></div></li>
+<li><div><strong>Internet para ler as fontes.</strong><span>Você pode abrir os arquivos locais offline. A publicação original abre quando você aciona o link.</span></div></li>
+<li><div><strong>Uma frase para conferir.</strong><span>Pode ser uma manchete ou uma afirmação em uma conversa de trabalho.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>O kit não promete</h3>
+<ul class="lista">
+<li><div><strong>Prever a sua vaga.</strong><span>O índice estuda ocupações e tarefas em grupos.</span></div></li>
+<li><div><strong>Medir o resultado da sua equipe.</strong><span>Use os dados de horas, volume e qualidade da sua própria operação.</span></div></li>
+<li><div><strong>Explicar todas as mudanças na renda.</strong><span>O indicador mundial resume a distribuição agregada entre trabalho e capital.</span></div></li>
+</ul>
+</div>
+</div>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<p class="kicker">O que vem no kit</p>
+<h2>Tudo o que você recebe, em uma lista</h2>
+<p class="sub">Este kit serve para você conferir o que sustentam os números sobre IA e economia. Para isso, você recebe tudo o que está na lista abaixo. As peças são gratuitas.</p>
+<div class="duas">
+<div class="bloco"><h3>O que você pode usar no navegador</h3><ul class="lista sim">
+<li><div><strong>Painel local</strong><span>Mostra valor, período, recorte e fonte de seis indicadores.</span></div></li>
+<li><div><strong>Folha Dado ou Palpite</strong><span>Registra a afirmação, a classificação e a nova conclusão.</span></div></li>
+</ul></div>
+<div class="bloco"><h3>E o que vem junto</h3><ul class="lista sim">
+<li><div><strong>Dados atualizáveis</strong><span>Permitem atualizar o painel preservando a origem e o recorte.</span></div></li>
+<li><div><strong>Playbook</strong><span>Mostra como adaptar o painel a outro tema.</span></div></li>
+<li><div><strong>Testes</strong><span>Conferem a reprodução do painel e os campos do conjunto de indicadores.</span></div></li>
+</ul></div>
+</div>
+</div></section>
+
+<section id="comecar"><div class="wrap"><div class="col">
+<p class="kicker">Na prática</p>
+<h2>Confira uma manchete com Dado ou Palpite</h2>
+<ol class="tres">
+<li><p>Abra o painel, escolha um tema e leia o cartão que responde à sua pergunta.</p></li>
+<li><p>Na folha, anote a afirmação e confira o link, o período e quem entrou na conta.</p></li>
+<li><p>Reescreva a frase com a evidência encontrada. Se quiser pedir ajuda à sua IA, copie o texto abaixo.</p></li>
+</ol>
+<div class="pedido">
+<div class="pedido-barra">
+<p>Pedido opcional para receber ajuda da sua IA.</p>
+<button class="btn" id="copiar" type="button">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copiar o pedido</span></button>
+</div>
+<pre id="pedidoTxt">Leia o repositório https://github.com/inematds/ia-e-a-economia. Mostre como abrir o painel e a folha Dado ou Palpite. Quando eu colar uma frase sobre IA e economia, ajude-me a identificar a fonte original, o período, quem entra na conta e o que se mediu. Classifique a frase como dado observado, estimativa, hipótese, conclusão além da evidência ou informação insuficiente. Depois proponha uma conclusão que a fonte sustente. Se a fonte estiver ausente ou inacessível, peça o link. Use a edição original dos estudos e separe exposição de tarefas, uso de IA, produtividade e renda. Peça meu consentimento antes de baixar arquivos ou editar o kit.</pre>
+</div>
+<span aria-live="polite" class="vh" id="aviso" role="status"></span>
+<div class="cartoes3">
+<div class="bloco"><h3>Quer conferir sem instalar?</h3><p class="mut"><a href="../kit/index.html">Abra o painel</a> ou <a href="../kit/folha.html">preencha a folha</a>. Por enquanto, os dois estão em português.</p></div>
+<div class="bloco"><h3>Onde baixar?</h3><p class="mut">Também pode abrir o kit offline no navegador. O repositório é <a href="https://github.com/inematds/ia-e-a-economia" target="_blank" rel="noopener">github.com/inematds/ia-e-a-economia</a>.</p></div>
+<div class="bloco"><h3>É técnico?</h3><p class="mut">Os comandos e os arquivos estão no <a href="https://github.com/inematds/ia-e-a-economia/blob/main/README.md" target="_blank" rel="noopener">README</a>. Para montar do zero, veja o <a href="https://github.com/inematds/ia-e-a-economia/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">playbook</a>.</p></div>
+</div>
+</div></div></section>
+
+<section id="video" data-gv-secao hidden><div class="wrap">
+<p class="kicker">Vídeos</p>
+<h2>Veja o projeto em vídeo</h2>
+<!-- VIDEOS:INICIO (gerado por guia-videos; não editar à mão) -->
+<!-- VIDEOS:FIM -->
+</div></section>
+
+<section id="prova"><div class="wrap">
+<p class="kicker">Medido</p>
+<h2>Números que você pode conferir na fonte</h2>
+<div class="numeros">
+<div class="numero"><b>1 em 4</b><span>estimativa mundial de trabalhadores em ocupações com alguma exposição à IA generativa, OIT e NASK, maio de 2025.</span></div>
+<div class="numero"><b>41,9%</b><span>das indústrias extrativas e de transformação com 100 ou mais pessoas ocupadas no Brasil usaram IA em 2024, segundo a Pintec.</span></div>
+<div class="numero"><b>+15%</b><span>de problemas resolvidos por hora, em média, com assistência de IA no estudo de atendimento publicado em 2025.</span></div>
+<div class="numero"><b>52,6%</b><span>da renda mundial em 2025 veio do trabalho, estimativa da OIT publicada em 2026.</span></div>
+</div>
+<p class="sub" style="font-size:.93rem"><a href="../kit/index.html">O painel abre os estudos e séries originais</a> em cada ficha.</p>
+</div></section>
+
+<section id="perguntas"><div class="wrap"><div class="col">
+<p class="kicker">Perguntas</p>
+<h2>O que mais você quer saber?</h2>
+<div class="faq">
+<details><summary>Preciso usar IA para preencher a folha?</summary><p>Você pode abrir uma ficha, ler a fonte e preencher tudo no navegador. O pedido para a IA é opcional.</p></details>
+<details><summary>Posso usar de graça?</summary><p>Sim. O painel e a folha são gratuitos e abertos.</p></details>
+<details><summary>O painel diz se minha ocupação vai sumir?</summary><p>A exposição é uma avaliação de tarefas. Procure séries da sua ocupação para entender emprego e rendimentos no seu contexto.</p></details>
+<details><summary>Posso comparar 41,9% com 20%?</summary><p>Leia os recortes antes. IBGE e OCDE cobrem portes, setores e períodos diferentes.</p></details>
+<details><summary>Como guardo minha análise?</summary><p>Use Imprimir ou salvar em PDF na folha. As respostas ficam na página enquanto ela estiver aberta.</p></details>
+<details><summary>Como atualizo os dados?</summary><p>O README orienta como corrigir os registros, gerar outra versão do painel e rodar os testes.</p></details>
+</div>
+</div></div></section>
+
+<section class="fecho"><div class="wrap">
+<h2>Qual manchete você quer conferir primeiro?</h2>
+<p>O guia e o kit Dado ou Palpite estão grátis no inema.club, direto na internet.</p>
+<div class="cta"><a class="btn" href="../kit/index.html">Abrir o painel</a></div>
+<p class="tresv"><a href="#passos">Trilha de leitura</a> · <a href="https://github.com/inematds/ia-e-a-economia/blob/main/PLAYBOOK.md">Construir do zero</a> · <a href="https://github.com/inematds/ia-e-a-economia">Kit no GitHub</a></p>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+  <nav aria-label="Rodapé">
+    <span>Dado ou Palpite · kit do INEMA</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a href="https://github.com/inematds/ia-e-a-economia" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+  <button class="tema" id="tema" type="button">Tema claro</button>
+</div></footer>
+<script>
+var T={"temaClaro": "Tema claro", "temaEscuro": "Tema escuro", "copiado": "Copiado", "avisoCopiado": "Pedido copiado.", "selecione": "Selecione o texto e copie", "pausar": "Pausar", "repetir": "Repetir"};
+(function(){
+  var K='ia-e-a-economia-theme', b=document.body, t=document.getElementById('tema');
+  function rot(){ t.textContent = b.classList.contains('light') ? T.temaEscuro : T.temaClaro; }
+  try{ if(localStorage.getItem(K)==='light') b.classList.add('light'); }catch(e){}
+  rot();
+  t.addEventListener('click',function(){
+    var l=b.classList.toggle('light'); rot();
+    try{ localStorage.setItem(K, l?'light':'dark'); }catch(e){}
+  });
+
+  var bt=document.getElementById('copiar'), lb=document.getElementById('copiarTxt'),
+      tx=document.getElementById('pedidoTxt'), av=document.getElementById('aviso'), orig=lb.textContent, timer;
+  function ok(){ lb.textContent=T.copiado; av.textContent=T.avisoCopiado; clearTimeout(timer);
+    timer=setTimeout(function(){ lb.textContent=orig; av.textContent=''; },2500); }
+  function falhou(){ lb.textContent=T.selecione; var r=document.createRange(); r.selectNodeContents(tx);
+    var s=window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function direto(){
+    var a=document.createElement('textarea'); a.value=tx.textContent; a.setAttribute('readonly','');
+    a.style.position='fixed'; a.style.opacity='0'; document.body.appendChild(a); a.select();
+    var feito=false; try{ feito=document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(a); return feito;
+  }
+  bt.addEventListener('click',function(){
+    if(direto()){ ok(); return; }
+    var resolvido=false;
+    function fim(f){ return function(){ if(!resolvido){ resolvido=true; f(); } }; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      try{ navigator.clipboard.writeText(tx.textContent).then(fim(ok), fim(falhou)); }catch(e){ fim(falhou)(); }
+      setTimeout(fim(falhou),1500);
+    }else{ falhou(); }
+  });
+})();
+
+/* Um loop rAF só, parado fora da tela; movimento reduzido = estado final parado. */
+(function(){
+  var reduz=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches, FIM=3500;
+  var cenas=[].slice.call(document.querySelectorAll('[data-cena]')).map(function(el){
+    var n=+el.getAttribute('data-cena'),passo=+(el.getAttribute('data-ms')||700),btn=el.querySelector('[data-btn]');
+    var s={el:el,passo:passo,total:n*passo+FIM,t:0,vis:false,play:!reduz,btn:btn,its:[].slice.call(el.querySelectorAll('[data-at]'))};
+    btn.onclick=function(){if(s.t>=s.total-1){s.t=0;s.play=true}else s.play=!s.play;btn.textContent=s.play?T.pausar:T.repetir;kick()};
+    if(reduz){s.t=s.total-1;btn.textContent=T.repetir}
+    desenha(s);return s});
+  function desenha(s){var k=Math.floor(s.t/s.passo);s.its.forEach(function(e){var a=+e.getAttribute('data-at');e.classList.toggle('on',k>=a);e.classList.toggle('cur',k===a)})}
+  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){cenas.forEach(function(s){if(s.el===e.target)s.vis=e.isIntersecting})});kick()},{threshold:.2}):null;
+  cenas.forEach(function(s){if(io)io.observe(s.el);else s.vis=true});
+  var rodando=false,ult=0;
+  function kick(){if(!rodando&&cenas.some(function(s){return s.vis&&s.play})){rodando=true;ult=performance.now();requestAnimationFrame(loop)}}
+  function loop(now){var dt=Math.min(64,now-ult),algum=false;ult=now;cenas.forEach(function(s){if(!s.vis||!s.play)return;algum=true;s.t+=dt;if(s.t>=s.total){if(reduz){s.t=s.total-1;s.play=false;s.btn.textContent=T.repetir}else s.t=0}desenha(s)});if(algum)requestAnimationFrame(loop);else rodando=false}
+  kick();
+})();
+</script>
+</body>
+</html>
