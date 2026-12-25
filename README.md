@@ -14,6 +14,13 @@ Você lê que a IA vai mudar o emprego, mas quer saber de onde veio a informaç�
 
 Copie o [pedido](PEDIDO.md) se quiser ajuda para conferir uma frase. Você também pode preencher a folha por conta própria.
 
+## Quanto custa
+
+Nada: o guia e o kit são gratuitos, e o painel e a folha funcionam no navegador sem IA e sem cobrança por uso. Só se você quiser ajuda da sua IA para conferir uma frase é que usa a conta que já tem nela. Se for um plano pago, confira o preço no site oficial.
+
+- **🧠 IA:** Opcional. Com o pedido pronto do kit, ela ajuda a achar a fonte, classificar a frase e propor uma conclusão. Isso gasta o limite do seu plano.
+- **⚙️ Programa, sem IA:** O painel, os filtros e a folha rodam no navegador, até offline. O gerador e os testes rodam em Python no seu computador. Nada disso gasta IA.
+
 ## O que vem no kit
 
 Este kit serve para você conferir o que sustentam os números sobre IA e economia.

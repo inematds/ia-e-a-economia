@@ -14,6 +14,13 @@ You read that AI is going to change jobs, but you want to know where that claim 
 
 Copy the [prompt](PEDIDO.en.md) if you’d like help checking a claim. You can also fill out the worksheet on your own.
 
+## How much it costs
+
+Nothing: the guide and the kit are free, and the dashboard and worksheet work in your browser with no AI and no usage fees. Only if you want help from your AI to check a claim do you use the account you already have with it. If it's a paid plan, check the price on the official website.
+
+- **🧠 AI:** Optional. With the kit's ready-made prompt, it helps you find the source, classify the claim, and suggest a conclusion. This uses up your plan's limit.
+- **⚙️ Software, no AI:** The dashboard, the filters, and the worksheet run in your browser, even offline. The generator and the tests run in Python on your computer. None of this uses AI.
+
 ## What’s in the kit
 
 Use this kit to see what the numbers on AI and the economy can support.

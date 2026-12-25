@@ -14,6 +14,13 @@ Lees que la IA va a cambiar el empleo, pero quieres saber de dónde salió esa i
 
 Copia la [instrucción](PEDIDO.es.md) si quieres ayuda para verificar una afirmación. También puedes completar la hoja por tu cuenta.
 
+## Cuánto cuesta
+
+Nada: la guía y el kit son gratuitos, y el panel y la hoja funcionan en el navegador sin IA y sin cobro por uso. Solo si quieres ayuda de tu IA para verificar una frase usas la cuenta que ya tienes en ella. Si es un plan de pago, revisa el precio en el sitio oficial.
+
+- **🧠 IA:** Opcional. Con la solicitud lista del kit, te ayuda a encontrar la fuente, clasificar la frase y proponer una conclusión. Esto consume el límite de tu plan.
+- **⚙️ Programa, sin IA:** El panel, los filtros y la hoja funcionan en el navegador, incluso sin conexión. El generador y las pruebas se ejecutan en Python en tu computadora. Nada de esto consume IA.
+
 ## Qué incluye el kit
 
 Este kit te ayuda a verificar qué afirmaciones respaldan las cifras sobre IA y economía.
