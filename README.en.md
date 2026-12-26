@@ -10,6 +10,8 @@ You read that AI is going to change jobs, but you want to know where that claim 
 
 🎬 Video (in Portuguese): [Will AI take jobs? Separate tasks from jobs before you believe it](https://www.youtube.com/watch?v=I-Ou-apPYCQ)
 
+🎬 Short (in Portuguese): [Check the numbers on AI before you believe them](https://www.youtube.com/watch?v=rnZA9WZfNEw)
+
 [Open the guide](https://inematds.github.io/ia-e-a-economia/guia/en/) · [Use the dashboard](https://inematds.github.io/ia-e-a-economia/kit/) · [Fill out the worksheet](https://inematds.github.io/ia-e-a-economia/kit/folha.html) · [Build it from scratch](PLAYBOOK.en.md)
 
 ## Ask your AI

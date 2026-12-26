@@ -10,6 +10,8 @@ Você lê que a IA vai mudar o emprego, mas quer saber de onde veio a informaç�
 
 🎬 Vídeo: [A IA vai tirar empregos? Separe tarefa de vaga antes de acreditar](https://www.youtube.com/watch?v=I-Ou-apPYCQ)
 
+🎬 Short: [Confira os números da IA antes de acreditar neles](https://www.youtube.com/watch?v=rnZA9WZfNEw)
+
 [Abrir o guia](https://inematds.github.io/ia-e-a-economia/guia/) · [Usar o painel](https://inematds.github.io/ia-e-a-economia/kit/) · [Preencher a folha](https://inematds.github.io/ia-e-a-economia/kit/folha.html) · [Construir do zero](PLAYBOOK.md)
 
 ## Peça para a sua IA
