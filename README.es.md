@@ -8,6 +8,8 @@
 
 Lees que la IA va a cambiar el empleo, pero quieres saber de dónde salió esa información. Dato o suposición es un kit gratuito con indicadores sobre trabajo, uso de IA, productividad e ingresos. Para cada cifra, consulta la fuente, el período, a quiénes abarca y hasta dónde llega la evidencia. La hoja te ayuda a verificar una afirmación en pocos pasos. Solo tienes que abrirla en el navegador.
 
+🎬 Video (en portugués): [¿La IA va a quitar empleos? Separa la tarea del puesto de trabajo antes de creerlo](https://www.youtube.com/watch?v=I-Ou-apPYCQ)
+
 [Abrir la guía](https://inematds.github.io/ia-e-a-economia/guia/es/) · [Usar el panel](https://inematds.github.io/ia-e-a-economia/kit/) · [Completar la hoja](https://inematds.github.io/ia-e-a-economia/kit/folha.html) · [Construir desde cero](PLAYBOOK.es.md)
 
 ## Pídele ayuda a tu IA

@@ -8,6 +8,8 @@
 
 You read that AI is going to change jobs, but you want to know where that claim comes from. Fact or Guess is a free kit with indicators on employment, AI use, productivity, and income. For each figure, you can see the source, the time period, who was counted, and what the evidence can support. The worksheet helps you check a claim in a few steps. Just open it in your browser.
 
+🎬 Video (in Portuguese): [Will AI take jobs? Separate tasks from jobs before you believe it](https://www.youtube.com/watch?v=I-Ou-apPYCQ)
+
 [Open the guide](https://inematds.github.io/ia-e-a-economia/guia/en/) · [Use the dashboard](https://inematds.github.io/ia-e-a-economia/kit/) · [Fill out the worksheet](https://inematds.github.io/ia-e-a-economia/kit/folha.html) · [Build it from scratch](PLAYBOOK.en.md)
 
 ## Ask your AI

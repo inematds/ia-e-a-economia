@@ -8,6 +8,8 @@
 
 Você lê que a IA vai mudar o emprego, mas quer saber de onde veio a informação. Dado ou Palpite é um kit gratuito com indicadores de trabalho, uso de IA, produtividade e renda. Para cada número, veja a fonte, o período, quem entrou na conta e o limite da evidência. A folha ajuda você a conferir uma frase em poucos passos. Basta abrir no navegador.
 
+🎬 Vídeo: [A IA vai tirar empregos? Separe tarefa de vaga antes de acreditar](https://www.youtube.com/watch?v=I-Ou-apPYCQ)
+
 [Abrir o guia](https://inematds.github.io/ia-e-a-economia/guia/) · [Usar o painel](https://inematds.github.io/ia-e-a-economia/kit/) · [Preencher a folha](https://inematds.github.io/ia-e-a-economia/kit/folha.html) · [Construir do zero](PLAYBOOK.md)
 
 ## Peça para a sua IA
