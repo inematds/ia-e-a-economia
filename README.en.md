@@ -12,6 +12,8 @@ You read that AI is going to change jobs, but you want to know where that claim 
 
 🎬 Short (in Portuguese): [Check the numbers on AI before you believe them](https://www.youtube.com/watch?v=rnZA9WZfNEw)
 
+🎬 Short (in Portuguese): [15% more of what? What the AI study really measured](https://www.youtube.com/watch?v=uM8MEq5eIK4)
+
 [Open the guide](https://inematds.github.io/ia-e-a-economia/guia/en/) · [Use the dashboard](https://inematds.github.io/ia-e-a-economia/kit/) · [Fill out the worksheet](https://inematds.github.io/ia-e-a-economia/kit/folha.html) · [Build it from scratch](PLAYBOOK.en.md)
 
 ## Ask your AI

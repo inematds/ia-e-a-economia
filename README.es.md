@@ -12,6 +12,8 @@ Lees que la IA va a cambiar el empleo, pero quieres saber de dónde salió esa i
 
 🎬 Short (en portugués): [Comprueba las cifras de la IA antes de creerlas](https://www.youtube.com/watch?v=rnZA9WZfNEw)
 
+🎬 Short (en portugués): [¿15% más de qué? Lo que el estudio de IA midió de verdad](https://www.youtube.com/watch?v=uM8MEq5eIK4)
+
 [Abrir la guía](https://inematds.github.io/ia-e-a-economia/guia/es/) · [Usar el panel](https://inematds.github.io/ia-e-a-economia/kit/) · [Completar la hoja](https://inematds.github.io/ia-e-a-economia/kit/folha.html) · [Construir desde cero](PLAYBOOK.es.md)
 
 ## Pídele ayuda a tu IA
