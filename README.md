@@ -14,6 +14,8 @@ Você lê que a IA vai mudar o emprego, mas quer saber de onde veio a informaç�
 
 🎬 Short: [15% a mais de quê? O que o estudo de IA mediu de verdade](https://www.youtube.com/watch?v=uM8MEq5eIK4)
 
+🎬 Short: [1 em 4 vai perder o emprego para a IA? O que o número mede](https://www.youtube.com/watch?v=iWEzgGdGvuc)
+
 [Abrir o guia](https://inematds.github.io/ia-e-a-economia/guia/) · [Usar o painel](https://inematds.github.io/ia-e-a-economia/kit/) · [Preencher a folha](https://inematds.github.io/ia-e-a-economia/kit/folha.html) · [Construir do zero](PLAYBOOK.md)
 
 ## Peça para a sua IA
